@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --kly-canvas: #F1F2F4;
+    --kly-surface-light-top: #F6F7F9;
+    --kly-surface-light-bottom: #E6E8EC;
+    --kly-surface-dark: #111214;
+    --kly-nav-pill: #E6E7EA;
+    --kly-ink-primary: #1A1A1D;
+    --kly-ink-secondary: #686B72;
+    --kly-ink-kicker: #7D8088;
+    --kly-border: #D8D9DE;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Arabic', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body {
+    background-color: var(--kly-canvas);
+    color: var(--kly-ink-primary);
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Arabic', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}

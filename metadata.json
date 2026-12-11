@@ -1,0 +1,6 @@
+{
+  "name": "KLYKIUM — Editorial Dental Clinic",
+  "description": "Pixel-faithful editorial dental clinic web experience featuring split-tone KLYKIUM typography, 3D porcelain visuals, and an interactive Before/After smile comparison slider.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
